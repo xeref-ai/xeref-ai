@@ -2,7 +2,7 @@
 
 Building practical AI-powered software and SaaS products.
 
-Core products are developed privately under the Xeref HQ organization.
+Core development is managed through the Xeref HQ GitHub organization.
 
 Public projects, documentation, and open-source components will be published here as they become available.
 
